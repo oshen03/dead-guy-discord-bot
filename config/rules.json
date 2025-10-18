@@ -1,0 +1,33 @@
+{
+  "moderation": {
+    "enabled": true,
+    "autoDelete": {
+      "spam": true,
+      "links": false,
+      "invites": true,
+      "mentions": {
+        "enabled": true,
+        "maxMentions": 5
+      }
+    },
+    "filters": {
+      "badWords": [],
+      "blockedDomains": []
+    }
+  },
+  "warnings": {
+    "enabled": true,
+    "maxWarnings": 3,
+    "actions": {
+      "1": "warn",
+      "2": "timeout",
+      "3": "kick"
+    }
+  },
+  "responses": {
+    "ruleViolation": "⚠️",
+    "warning": "You have been warned.",
+    "timeout": "Timeout applied.",
+    "deleted": "Message removed."
+  }
+}
